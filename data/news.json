@@ -1,5 +1,49 @@
 [
  {
+  "id": "2026-12-01-joe-satriani-and-steve-vai-in-conversation-i-would-assume-th",
+  "date": "2026-12-01",
+  "when": "2026-12-01T22:51:29+08:00",
+  "src": "Guitar World",
+  "url": "https://www.guitarworld.com/artists/guitarists/steve-vai-joe-satriani-in-coversation",
+  "title_en": "Joe Satriani and Steve Vai in conversation: “I would assume that we’re kinda peaking at intense guitar technique”",
+  "links": [
+   {
+    "url": "lesson-career-advice-guthrie-govan.html",
+    "title": "葛斯里·戈文（Guthrie Govan）的吉他心得：像說話一樣即興、音階只是字母"
+   },
+   {
+    "url": "lesson-career-advice-john-petrucci.html",
+    "title": "約翰·佩楚奇（John Petrucci）的吉他心得：節拍器、練習時間與記錄靈感"
+   },
+   {
+    "url": "lesson-career-advice-paul-gilbert.html",
+    "title": "保羅·吉伯特（Paul Gilbert）的吉他心得：用耳朵練琴、旋律與教學觀"
+   }
+  ],
+  "added": "2026-12-02T13:06:40.903093+08:00",
+  "st": "ok",
+  "title": "走過半世紀師徒情誼！喬·沙翠亞尼與史提夫·范回顧音樂路並推合作新專輯",
+  "body": [
+   "吉他大師喬·沙翠亞尼（Joe Satriani）與史提夫·范（Steve Vai）在訪談中暢談半世紀的情誼。兩人緣起於1973年，當時年僅12歲的范在長島（Long Island）拜沙翠亞尼為師。1996年沙翠亞尼創立G3巡演，打破業界隔閡將各路好手聚在一起，兩人多年來始終是舞台上的核心搭檔。",
+   "生涯緊密交織的兩人，今年首度推出正式合作專輯《The Sea of Emotion》。范在對談中感性透露，即便如今自己已過花甲之年，沙翠亞尼依然是他無可取代的英雄與導師；沙翠亞尼則表示，這份源於青少年時期的深厚基礎，是支撐彼此度過音樂生涯風浪的最大力量。"
+  ],
+  "cat": "吉他手",
+  "by": "gemini:gemini-3.6-flash",
+  "problems": [],
+  "photo": {
+   "zh": "喬·沙翠亞尼",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Satriani_2010_13_12_1112.jpg/500px-Satriani_2010_13_12_1112.jpg",
+   "w": 500,
+   "h": 667,
+   "artist": "Shape Prior",
+   "license": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Satriani_2010_13_12_1112.jpg",
+   "en": "Joe Satriani"
+  },
+  "listen": "Joe Satriani"
+ },
+ {
   "id": "2026-11-26-his-playing-drove-the-songs-that-took-us-around-the-world-du",
   "date": "2026-11-26",
   "when": "2026-11-26T19:29:40+08:00",
