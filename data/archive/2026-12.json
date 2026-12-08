@@ -1,5 +1,45 @@
 [
  {
+  "id": "2026-12-09-gibson-and-dave-mustaine-just-reinvented-the-les-paul-for-me",
+  "date": "2026-12-09",
+  "when": "2026-12-09T00:00:00+08:00",
+  "src": "Guitar World",
+  "url": "https://www.guitarworld.com/gear/electric-guitars/gibson-dave-mustaine-les-paul-modern-long-scale",
+  "title_en": "Gibson and Dave Mustaine just reinvented the Les Paul for metal: “I’ve always wanted to design a Les Paul for thrash players”",
+  "links": [
+   {
+    "url": "lesson-legend-37-les-paul.html",
+    "title": "萊斯·保羅（Les Paul）：實心電吉他與多軌錄音的先驅"
+   },
+   {
+    "url": "lesson-hist-19-brand-gibson.html",
+    "title": "吉布森（Gibson）品牌故事"
+   }
+  ],
+  "added": "2026-12-09T04:03:04.341151+08:00",
+  "st": "ok",
+  "title": "吉布森攜手戴夫·穆斯坦推出專為金屬樂設計的長弦長萊斯·保羅電吉他",
+  "body": [
+   "吉布森（Gibson）再度聯手麥加帝斯樂團（Megadeth）主唱戴夫·穆斯坦（Dave Mustaine），發表全新簽名款電吉他 Dave Mustaine Les Paul Modern Long Scale。穆斯坦曾在2023年透露該合作正在進行，希望能為鞭擊金屬樂手打造專屬的萊斯·保羅（Les Paul）。",
+   "該琴將有效弦長延伸至25.5吋並配置24格琴格，更利於進行降音調音。琴身採減重桃花心木搭配楓木貼面，搭載希摩·鄧肯（Seymour Duncan）專屬雙線圈拾音器，以及格羅佛（Grover）鎖定弦鈕與納許維爾（Nashville）鋁製琴橋，琴頭後方還印有穆斯坦的頭像剪影。"
+  ],
+  "cat": "新琴・器材",
+  "by": "gemini:gemini-3.8-flash",
+  "problems": [],
+  "photo": {
+   "zh": "萊斯·保羅",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Les_Paul%2C_ca._Jan._1947_%28William_P._Gottlieb_07001%29.jpg/500px-Les_Paul%2C_ca._Jan._1947_%28William_P._Gottlieb_07001%29.jpg",
+   "w": 500,
+   "h": 536,
+   "artist": "William P. Gottlieb",
+   "license": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_Paul,_ca._Jan._1947_(William_P._Gottlieb_07001).jpg",
+   "en": "Les Paul"
+  },
+  "listen": "Les Paul"
+ },
+ {
   "id": "2026-12-03-fender-acquires-key-g-l-assets-and-rights-to-leo-fender-s-na",
   "date": "2026-12-03",
   "when": "2026-12-03T17:19:31+08:00",
