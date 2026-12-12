@@ -1,5 +1,60 @@
 [
  {
+  "id": "2026-12-11-don-mclean-singer-songwriter-behind-american-pie-and-vincent",
+  "date": "2026-12-11",
+  "when": "2026-12-11T06:53:51+08:00",
+  "src": "Guitar Player",
+  "url": "https://www.guitarplayer.com/guitarists/don-mclean-singer-songwriter-behind-american-pie-and-vincent-dies-at-81",
+  "title_en": "Don McLean, singer-songwriter behind “American Pie” and “Vincent,” dies at 81",
+  "links": [
+   {
+    "url": "lesson-legend-28-slash.html",
+    "title": "史萊許（Slash）：槍與玫瑰的 Les Paul 旋律獨奏"
+   },
+   {
+    "url": "lesson-legend-32-pete-townshend.html",
+    "title": "彼特·湯森（Pete Townshend）：用強力和弦與搖滾歌劇改寫搖滾的人"
+   },
+   {
+    "url": "lesson-hist-140-rare-auction-records.html",
+    "title": "吉他拍賣天價紀錄"
+   }
+  ],
+  "added": "2026-12-12T11:20:40.138974+08:00",
+  "st": "ok",
+  "title": "創作《American Pie》傳奇民謠歌手唐·麥克林逝世 享壽81歲",
+  "body": [
+   "以經典名曲《American Pie》聞名全球的美國民謠創作歌手唐·麥克林（Don McLean），於12月10日在加州（California）棕櫚泉（Palm Springs）因心臟病併發症引發心跳驟停辭世，享壽81歲，其經理人已證實該消息。",
+   "麥克林於1971年使用馬丁（Martin）D-28木吉他錄製長達近9分鐘的《American Pie》，以巴迪·霍利（Buddy Holly）1959年的空難事件為起點，唱出時代劇變與內心情感，隔年登上排行榜冠軍。此外，他致敬梵谷的代表作《Vincent》同樣傳唱至今，留下深遠的音樂影響力。"
+  ],
+  "cat": "吉他手",
+  "by": "gemini:gemini-3.8-flash",
+  "problems": [],
+  "who": [
+   {
+    "name": "Don McLean",
+    "artist": "Don McLean"
+   },
+   {
+    "name": "Buddy Holly",
+    "artist": "Buddy Holly"
+   },
+   {
+    "name": "Ritchie Valens",
+    "artist": "Ritchie Valens"
+   },
+   {
+    "name": "Pete Seeger",
+    "artist": "Pete Seeger"
+   },
+   {
+    "name": "Bo Diddley",
+    "artist": "Bo Diddley"
+   }
+  ],
+  "listen": "Don McLean"
+ },
+ {
   "id": "2026-12-09-gibson-and-dave-mustaine-just-reinvented-the-les-paul-for-me",
   "date": "2026-12-09",
   "when": "2026-12-09T00:00:00+08:00",
