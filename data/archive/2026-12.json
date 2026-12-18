@@ -1,5 +1,45 @@
 [
  {
+  "id": "2026-12-17-joe-satriani-and-steve-vai-announce-first-ever-satch-vai-gui",
+  "date": "2026-12-17",
+  "when": "2026-12-17T22:09:54+08:00",
+  "src": "Premier Guitar",
+  "url": "https://www.premierguitar.com/news/joe-satriani-and-steve-vai-announce-first-ever-satch-vai-guitar-camp-in-windsor-uk",
+  "title_en": "Joe Satriani and Steve Vai Announce First-Ever Satch/Vai Guitar Camp in Windsor, UK",
+  "links": [
+   {
+    "url": "lesson-legend-29-steve-vai.html",
+    "title": "史提夫·范（Steve Vai）：從札帕樂團走出的電吉他魔術師"
+   },
+   {
+    "url": "lesson-legend-30-joe-satriani.html",
+    "title": "喬·沙翠亞尼（Joe Satriani）：讓演奏搖滾登上排行榜的吉他名師"
+   }
+  ],
+  "added": "2026-12-18T09:31:09.267789+08:00",
+  "st": "ok",
+  "title": "喬·沙翠亞尼與史提夫·范宣布2027年首度舉辦英格蘭吉他營",
+  "body": [
+   "吉他大師喬·沙翠亞尼（Joe Satriani）與史提夫·范（Steve Vai）宣布，將於2027年7月18日至21日在英國溫莎（Windsor）的博蒙特莊園（De Vere Beaumont Estate），聯手舉辦首屆 Satch/Vai Guitar Camp 吉他營。這場為期四天的沉浸式活動不限年齡與演奏程度，歡迎所有吉他愛好者與樂手參加。",
+   "營隊期間兩位大師將主持每日大師班，晚間則與皮特·索恩（Pete Thorn）等樂手同台演出並展開即興演奏。現場亦邀請歐拉·英格倫（Ola Englund）等知名吉他手帶領小組分班教學，行程包含莊園住宿、餐飲及專屬簽名紀念禮品。"
+  ],
+  "cat": "演出・活動",
+  "by": "gemini:gemini-3.8-flash",
+  "problems": [],
+  "photo": {
+   "zh": "喬·沙翠亞尼",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Satriani_2010_13_12_1112.jpg/500px-Satriani_2010_13_12_1112.jpg",
+   "w": 500,
+   "h": 667,
+   "artist": "Shape Prior",
+   "license": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Satriani_2010_13_12_1112.jpg",
+   "en": "Joe Satriani"
+  },
+  "listen": "Joe Satriani"
+ },
+ {
   "id": "2026-12-15-trey-anastasio-susan-tedeschi-and-derek-trucks-deliver-a-15",
   "date": "2026-12-15",
   "when": "2026-12-15T00:43:38+08:00",
