@@ -485,6 +485,19 @@
    "added": "2026-12-03T22:13:25.083166+08:00"
   }
  ],
+ "06-18": [
+  {
+   "y": "1967",
+   "t": "吉米·罕醉克斯（Jimi Hendrix）身穿沙德威克（Shadwick）形容極具異國風情的服裝，在布萊恩·瓊斯（Brian Jones）介紹其為「聽過最令人興奮的表演者」後，以快節奏改編豪林·沃夫（Howlin' Wolf）的歌曲〈Killing Floor〉開場演出。",
+   "cat": "傳奇演出",
+   "score": 5,
+   "src": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+   "story": "lesson-legend-02-jimi-hendrix.html",
+   "en": "On June 18, 1967, introduced by Brian Jones as \"the most exciting performer [he had] ever heard\", Hendrix opened with a fast arrangement of Howlin' Wolf's song \"Killing Floor\", wearing what Shadwick described as \"clothes as exotic as any on display elsewhere\".",
+   "id": "e5220dd852",
+   "added": "2026-12-23T12:00:07.054673+08:00"
+  }
+ ],
  "06-20": [
   {
    "y": "1983",
@@ -852,6 +865,17 @@
    "en": "Hendrix attended a performance of the newly formed Cream at the Central London Polytechnic on 1 October 1966, during which he sat in on a double-timed version of \"Killing Floor\".",
    "id": "75b483f8d4",
    "added": "2026-12-02T18:01:51.936899+08:00"
+  },
+  {
+   "y": "1966",
+   "t": "查斯·錢德勒（Chas Chandler）帶吉米·罕醉克斯（Jimi Hendrix）到鮮奶油樂團（Cream）預定演出的倫敦理工學院（London Polytechnic），罕醉克斯並在此結識了吉他手艾瑞克·克萊普頓（Eric Clapton）。",
+   "cat": "改變命運",
+   "score": 5,
+   "src": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+   "story": "lesson-legend-02-jimi-hendrix.html",
+   "en": "On October 1, 1966, Chandler brought Hendrix to the London Polytechnic at Regent Street, where Cream was scheduled to perform, and where Hendrix and guitarist Eric Clapton met.",
+   "id": "66aaaf9f04",
+   "added": "2026-12-23T11:58:40.506562+08:00"
   }
  ],
  "10-23": [
