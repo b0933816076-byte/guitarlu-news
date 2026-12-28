@@ -915,6 +915,19 @@
    "added": "2026-11-23T02:48:09.375574+08:00"
   }
  ],
+ "10-31": [
+  {
+   "y": "1938",
+   "t": "二十三歲的羅賽塔·薩普修女（Sister Rosetta Tharpe）首次進行錄音，為笛卡唱片（Decca Records）錄製了四首歌曲。這些歌曲隨即大受歡迎，讓她一夕成名，成為首批商業成功的福音錄音藝人之一。",
+   "cat": "改變命運",
+   "score": 4,
+   "src": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+   "story": "lesson-legend-107-sister-rosetta-tharpe.html",
+   "en": "On October 31, 1938, at age 23, Tharpe recorded for the first time – four sides for Decca Records.",
+   "id": "79ea343069",
+   "added": "2026-12-29T05:42:56.888155+08:00"
+  }
+ ],
  "11-02": [
   {
    "y": "1928",
@@ -1065,6 +1078,19 @@
    "en": "Recording for the Experience's third and final studio album, Electric Ladyland, began as early as December 20, 1967, at Olympic Studios.",
    "id": "91c0813fe9",
    "added": "2026-11-28T04:28:31.863242+08:00"
+  }
+ ],
+ "12-23": [
+  {
+   "y": "1938",
+   "t": "羅賽塔·薩普修女（Sister Rosetta Tharpe）在紐約卡內基音樂廳（Carnegie Hall）登上約翰·哈蒙德（John Hammond）的《Spirituals to Swing》音樂會演出。",
+   "cat": "傳奇演出",
+   "score": 4,
+   "src": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+   "story": "lesson-legend-107-sister-rosetta-tharpe.html",
+   "en": "Tharpe's appearances with Cab Calloway at Harlem's Cotton Club in October 1938 and in John Hammond's \"Spirituals to Swing\" concert at Carnegie Hall on December 23, 1938, gained her more fame, along with notoriety.",
+   "id": "0b49bac5d8",
+   "added": "2026-12-29T05:47:52.104423+08:00"
   }
  ]
 }
